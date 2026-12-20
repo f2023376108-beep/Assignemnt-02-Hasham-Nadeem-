@@ -1,0 +1,73 @@
+{
+  "config": {
+    "model": "yolov8s",
+    "imgsz": 640,
+    "epochs": 25,
+    "batch": 16,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "lrf": 0.01,
+    "weight_decay": 0.0005,
+    "patience": 10,
+    "workers": 2,
+    "seed": 42,
+    "train_subset": 3000
+  },
+  "operating_point_conf": 0.25,
+  "eval_conf": 0.001,
+  "eval_nms_iou": 0.7,
+  "split_sizes": {
+    "train": 3000,
+    "val": 548,
+    "test": 1610
+  },
+  "shared_classes": [
+    "person",
+    "bicycle",
+    "car",
+    "motorcycle",
+    "bus",
+    "truck"
+  ],
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "ultralytics": "8.4.250",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "opencv": "4.14.0",
+    "seed": 42
+  },
+  "baseline": {
+    "precision": 0.25156895975684296,
+    "recall": 0.10959647304310645,
+    "map50": 0.08676718466540183,
+    "map5095": 0.051230286390178605,
+    "preprocess_ms": 1.570356519997631,
+    "inference_ms": 6.540908410001407,
+    "postprocess_ms": 1.06856673999971,
+    "total_ms": 9.179831669998748,
+    "fps": 108.93445936140313
+  },
+  "finetuned_shared": {
+    "precision": 0.461758583609919,
+    "recall": 0.33168108263666424,
+    "map50": 0.31330833970900807,
+    "map5095": 0.1884169647436078,
+    "preprocess_ms": 1.8989176099876204,
+    "inference_ms": 8.347473509975316,
+    "postprocess_ms": 1.5190437000001111,
+    "total_ms": 11.765434819963048,
+    "fps": 84.9947337520621
+  },
+  "finetuned_native_10class": {
+    "Precision": 0.395944203268402,
+    "Recall": 0.31868706317223394,
+    "mAP@0.5": 0.28231335556951653,
+    "mAP@0.5:0.95": 0.1602064161402779
+  },
+  "training_args_file": "/content/work/runs/ft/args.yaml"
+}

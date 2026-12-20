@@ -1,0 +1,39 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "ultralytics": "8.4.250",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "opencv": "4.14.0",
+  "seed": 42
+}
+
+geopandas==1.2.1
+kagglehub==1.0.3
+matplotlib==3.10.0
+matplotlib-inline==0.2.2
+matplotlib-venn==1.1.2
+numpy==2.4.6
+opencv-contrib-python==4.14.0.94
+opencv-python==5.1.0.95
+opencv-python-headless==5.1.0.95
+pandas==2.2.3
+pandas-datareader==0.11.1
+pandas-gbq==0.30.0
+pandas-stubs==2.2.3.250527
+PyYAML==6.0.5
+sklearn-pandas==2.2.0
+torch==2.14.1+cu130
+torchao==0.10.0
+torchaudio==2.11.0+cu130
+torchcodec==0.17.0+cu130
+torchdata==0.11.0
+torchsummary==1.5.1
+torchtune==0.6.1
+torchvision==0.29.1+cu130
+ultralytics==8.4.250
+ultralytics-platform==0.2.13
+ultralytics-thop==2.2.6
